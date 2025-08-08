@@ -1,0 +1,8 @@
+.env
+.env.development
+database.env
+node_modules/
+uploads/
+!uploads/announces/README.md
+!uploads/avatars/README.md
+!uploads/products/README.md
